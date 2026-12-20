@@ -21,7 +21,7 @@ function copyAssets() {
 export default defineConfig({
   // Relative base so the build works when served from a GitHub Pages
   // project path such as https://<user>.github.io/assignment_6/
-  base: './',
+  base: '/assignment_6/',
   plugins: [react(), copyAssets()],
   server: {
     port: 3000,
