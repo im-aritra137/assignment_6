@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "name": "Design Tool",
+    "description": "A powerful design tool for creating stunning interfaces.",
+    "price": 199,
+    "period": "one-time",
+    "tag": "popular",
+    "tagType": "popular",
+    "features": ["Vector editing", "Layer management", "Export options"],
+    "icon": "assets/design-tool.png"
+  },
+  {
+    "id": 2,
+    "name": "Operation System",
+    "description": "Operating system optimized for productivity.",
+    "price": 99,
+    "period": "monthly",
+    "tag": "new",
+    "tagType": "new",
+    "features": ["Cloud sync", "Multi-device", "Secure"],
+    "icon": "assets/operation.png"
+  },
+  {
+    "id": 3,
+    "name": "Portfolio Showcase",
+    "description": "Showcase your work with beautiful portfolios.",
+    "price": 149,
+    "period": "one-time",
+    "tag": "best seller",
+    "tagType": "best seller",
+    "features": ["Responsive design", "Custom themes", "Analytics"],
+    "icon": "assets/portfolio.png"
+  },
+  {
+    "id": 4,
+    "name": "Shopping Cart",
+    "description": "Manage your shopping with ease.",
+    "price": 0,
+    "period": "one-time",
+    "tag": "popular",
+    "tagType": "popular",
+    "features": ["Wishlist", "Coupons", "Order history"],
+    "icon": "assets/shopping-cart.png"
+  },
+  {
+    "id": 5,
+    "name": "Social Media Kit",
+    "description": "Boost your social media presence.",
+    "price": 79,
+    "period": "monthly",
+    "tag": "new",
+    "tagType": "new",
+    "features": ["Scheduling", "Analytics", "Templates"],
+    "icon": "assets/social-media.png"
+  },
+  {
+    "id": 6,
+    "name": "Writing Assistant",
+    "description": "Assist your writing with AI-powered suggestions.",
+    "price": 59,
+    "period": "one-time",
+    "tag": "best seller",
+    "tagType": "best seller",
+    "features": ["Grammar check", "Style suggestions", "Export"],
+    "icon": "assets/writing_2327400 1.png"
+  }
+]

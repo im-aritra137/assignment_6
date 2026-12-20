@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "name": "Design Tool Pro",
+    "description": "Professional design software with advanced vector editing and UI design capabilities.",
+    "price": 199,
+    "period": "one-time",
+    "tag": "popular",
+    "tagType": "popular",
+    "features": ["Vector editing", "Layer management", "Export to multiple formats"],
+    "icon": "assets/products/design-tool.png"
+  },
+  {
+    "id": 2,
+    "name": "Operation System",
+    "description": "Optimize your workflow with our powerful operating system designed for productivity.",
+    "price": 99,
+    "period": "monthly",
+    "tag": "new",
+    "tagType": "new",
+    "features": ["Cloud sync", "Multi-device support", "Secure encryption"],
+    "icon": "assets/products/operation.png"
+  },
+  {
+    "id": 3,
+    "name": "Portfolio Showcase",
+    "description": "Build stunning online portfolios to showcase your work and attract clients.",
+    "price": 149,
+    "period": "one-time",
+    "tag": "best seller",
+    "tagType": "best seller",
+    "features": ["Responsive design", "Custom themes", "Built-in analytics"],
+    "icon": "assets/products/portfolio.png"
+  },
+  {
+    "id": 4,
+    "name": "Shopping Cart Manager",
+    "description": "Complete e-commerce solution for managing your online store efficiently.",
+    "price": 0,
+    "period": "one-time",
+    "tag": "popular",
+    "tagType": "popular",
+    "features": ["Wishlist management", "Coupon system", "Order tracking"],
+    "icon": "assets/products/shopping-cart.png"
+  },
+  {
+    "id": 5,
+    "name": "Social Media Kit",
+    "description": "Boost your social media presence with scheduling and analytics tools.",
+    "price": 79,
+    "period": "monthly",
+    "tag": "new",
+    "tagType": "new",
+    "features": ["Post scheduling", "Analytics dashboard", "Content templates"],
+    "icon": "assets/products/social-media.png"
+  },
+  {
+    "id": 6,
+    "name": "AI Writing Assistant",
+    "description": "Enhance your writing with intelligent AI-powered suggestions and corrections.",
+    "price": 59,
+    "period": "one-time",
+    "tag": "best seller",
+    "tagType": "best seller",
+    "features": ["Grammar checking", "Style suggestions", "Export capabilities"],
+    "icon": "assets/products/writing_2327400 1.png"
+  }
+]
