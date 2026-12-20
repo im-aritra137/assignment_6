@@ -34,21 +34,25 @@ DigiTools is a comprehensive digital marketplace featuring curated premium tools
 ### Installation
 
 1. Clone the repository:
+
 ```bash
 git clone https://github.com/yourusername/digitools.git
 ```
 
 2. Navigate to project directory:
+
 ```bash
 cd digitools
 ```
 
 3. Install dependencies:
+
 ```bash
 npm install
 ```
 
 4. Start the development server:
+
 ```bash
 npm run dev
 ```
@@ -99,7 +103,3 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 This project is for educational purposes as part of an academic assignment.
 
 ---
-
-**Live Demo:** https://im-aritra137.github.io/assignment_6/
-
-**GitHub Repository:** https://github.com/im-aritra137/assignment_6
