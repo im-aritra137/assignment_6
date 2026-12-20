@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Build output
+# (dist/ is intentionally committed so the built site can be served on GitHub Pages)
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Editor / OS files
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Local tooling runtime
+.github/modernize/.runtime/agent-hooks/
